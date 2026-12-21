@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><title>GAMED · SMM Studio</title>
+<style>
+@font-face{font-family:Inter;src:url("@INTER@");font-weight:100 900}
+@font-face{font-family:Display;src:url("@DISPLAY@")}
+@CSS@
+</style></head>
+<body>
+<header>
+ <div class="brand"><img id="wordmark" alt="Gamed"><span>SMM Studio</span></div>
+ <div class="history"><button id="undo" aria-label="Undo" title="Undo · ⌘Z" data-i="undo"></button><button id="redo" aria-label="Redo" title="Redo · ⇧⌘Z" data-i="redo"></button></div>
+ <div id="save"><i data-i="cloud"></i><span>Local project</span></div>
+ <button id="help" title="Help" aria-label="Help" data-i="help"></button>
+ <div class="download"><button id="png"><i data-i="download"></i><b>Download PNG</b></button><button aria-label="Export options" id="more" data-i="down"></button>
+ <div id="menu" hidden><button id="batch">All formats · ZIP</button><button id="series">Entire series · ZIP</button><button id="bundle">All cards and formats · ZIP</button></div></div>
+</header>
+<main>
+ <aside class="library">
+  <h2>Templates</h2><nav id="templates"></nav>
+  <div class="sep"></div>
+  <div class="between"><h3 id="variantLabel">Variants</h3><div id="manage"><button id="prevStep" aria-label="Move left" title="Move left" data-i="right"></button><button id="nextStep" aria-label="Move right" title="Move right" data-i="right"></button><button id="remove" title="Remove step" data-i="trash"></button><button id="add" title="Add step" data-i="plus"></button></div></div>
+  <div id="variants"></div>
+  <div class="spacer"></div>
+  <button id="reset"><i data-i="reset"></i>Reset layout</button>
+ </aside>
+ <section class="work">
+  <div class="formats"><div id="formats"></div></div>
+  <div id="stage">
+   <div id="paper"><canvas width="1080" height="1350" id="art" aria-label="Preview"></canvas><div id="guide" hidden></div></div>
+  </div>
+  <div id="toolbar"><span id="res"></span><div class="actions">
+   <button id="guides" aria-label="Safe area" title="Safe area" data-i="safe"></button>
+   <button id="expand" aria-label="Focus mode" title="Focus mode · Esc" data-i="expand"></button>
+  </div></div>
+ </section>
+ <aside class="settings">
+  <section id="segments" hidden><div class="between"><h2>Segments</h2><button id="auto">Auto</button></div>
+  <div class="between"><label for="total">Segment count</label><select id="total"></select></div>
+  <div class="between"><label for="active">Active segment</label><select id="active"></select></div></section>
+  <section><div class="between"><h2>Text</h2><button class="light" id="typeInfo" aria-label="Font details" title="Font details" data-i="info"></button></div>
+   <label for="title" class="between">Headline <small id="count"></small></label>
+   <textarea id="title" rows="2" maxlength="70" spellcheck="false" placeholder="Enter headline"></textarea>
+   <div class="steps" id="sizes"><button data-size="70">Medium</button><button data-size="100">Large</button><button data-size="125">Huge</button></div>
+   <label for="sub" id="subLabel"></label><textarea rows="1" maxlength="42" id="sub" spellcheck="false"></textarea>
+  </section>
+  <section class="asset" id="heroSection">
+   <div class="between"><h2>Character</h2><button class="all" id="allhero">All<i data-i="right"></i></button></div>
+   <div class="picks" id="hero"></div>
+   <div class="slider"><label for="zoom">Scale</label><input id="zoom" type="range" min="40" max="240"><output for="zoom"></output></div>
+   <div class="between"><button class="move" id="movehero"><i data-i="move"></i>Move character</button><button title="Reset position" aria-label="Reset character crop" data-i="reset" id="resethero"></button></div>
+  </section>
+  <section class="asset">
+   <div class="between"><h2>Background</h2><button class="all" id="allbg">All<i data-i="right"></i></button></div>
+   <div class="picks" id="bg"></div>
+   <div class="slider"><label for="light">Brightness</label><input id="light" type="range" min="0" max="100"><output for="light"></output></div>
+   <div class="slider" id="bgZoomRow" hidden><label for="bzoom">Scale</label><input id="bzoom" type="range" min="100" max="240"><output for="bzoom"></output></div>
+   <div class="between"><button class="move" id="movebg"><i data-i="move"></i>Move background</button><button title="Reset position" aria-label="Reset background crop" data-i="reset" id="resetbg"></button></div>
+   <label class="between toggle">Brand grid<input type="checkbox" id="grid"></label>
+  </section>
+ </aside>
+</main>
+<dialog id="modal"><div class="between"><h2 id="modalTitle"></h2><button title="Close" data-i="close" id="close"></button></div><div id="modalBody"></div></dialog>
+<input type="file" id="file" multiple hidden accept="image/png,image/webp,image/jpeg,image/avif">
+<div id="toast" role="status" hidden></div>
+<script>@ZIP@</script>
+<script>
+const assets=@DATA@
+@PAINT@
+@SCRIPT@
+</script></body></html>
