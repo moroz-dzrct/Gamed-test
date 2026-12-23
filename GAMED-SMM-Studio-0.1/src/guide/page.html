@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAMED · AI Brand Guide</title>
+<meta name="description" content="GAMED brand assets, visual references and instructions for creating illustrations and banners in SMM Studio.">
+<link rel="alternate" type="text/markdown" href="GAMED.md">
+<style>
+@font-face{font-family:Inter;src:url(brand/Inter.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:Display;src:url(brand/Display.woff2);font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--muted:#a3b2c5;--line:#25303e;--ice:#82bcff;--ink:#edf3fb}
+body{margin:0;background:#090d13;font:16px/1.65 Inter,sans-serif;color:#c6d1de}
+.wrap{width:min(1160px,91%);margin:auto}
+header{background:#101620;border-bottom:1px solid var(--line)}
+header .wrap,.actions,header a{display:flex;align-items:center;gap:12px}
+header .wrap{height:68px;justify-content:space-between}
+header img{width:120px}
+header a{font-size:14px;font-weight:550;color:var(--ink)}
+a{color:var(--ice);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px;color:white}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.hero{background:linear-gradient(90deg,#090d13 0%,#090d13d9 35%,transparent 72%),url(brand/3609.webp) calc(50% + min(23vw, 340px)) 29% / auto 145% no-repeat,url(brand/1657.webp) center/cover;border-bottom:1px solid var(--line)}
+.hero .wrap{padding:53px 0 42px}
+h1,.specimen strong{font:clamp(72px,8.35vw,114px)/.8 Display,sans-serif;margin:0 0 14px -.02em;padding:.06em .13em .08em 0;letter-spacing:0;background:linear-gradient(#def4ff 16%,white 74%) 0 .06em/100% .8em repeat-y;background-clip:text;color:transparent;width:fit-content}
+.hero p{font-size:17px;font-weight:500;max-width:485px;margin:12px 0 24px;color:var(--ink)}
+.actions{flex-wrap:wrap;gap:9px}
+button,.actions a{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 15px;border-radius:8px;font:600 14px Inter,sans-serif;color:var(--ink);border:1px solid #3a485a;background:#151e2b}
+button:hover,.actions a:hover{background:#253449;text-decoration:none}
+.actions .primary{background:#236fd8;border-color:#398bff;color:white}
+.actions .primary:hover{background:#185dbb}
+#hint{font-size:13px;font-weight:400;color:#bcc9d8;line-height:1.55;max-width:490px;margin:14px 0 0}
+main{display:grid;grid-template-columns:244px minmax(0,1fr);gap:clamp(35px,6vw,90px);padding-bottom:80px}
+nav{position:sticky;top:24px;padding-top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto}
+nav a{display:flex;gap:12px;align-items:baseline;color:var(--muted);font-size:14px;line-height:1.4;padding:10px 0}
+nav span,h2 span{color:var(--ice);font:600 12px Inter;letter-spacing:.06em}
+nav a.active{color:white;font-weight:650}
+article{min-width:0;max-width:840px}
+section{padding:44px 0 31px;border-bottom:1px solid var(--line)}
+h2,h3,strong{color:var(--ink)}
+h2{display:flex;gap:15px;align-items:baseline;font-size:clamp(26px,3vw,37px);line-height:1.13;letter-spacing:-.04em;margin:0 0 24px;font-weight:680}
+h3{margin:32px 0 8px;line-height:1.25;font-size:21px;letter-spacing:-.025em}
+p,li{margin:13px 0}
+ol,ul{padding-left:23px}
+li::marker{color:var(--ice)}
+pre{position:relative;background:#101923;border:1px solid var(--line);border-radius:11px;padding:49px 20px 20px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;color:#dce7f3;margin:20px 0}
+code{font:14px/1.65 Menlo,monospace}
+pre .copy{position:absolute;top:8px;right:9px;font-size:12px;padding:6px 10px;min-height:30px}
+.table{overflow:auto}
+table{width:100%;font-size:14px;text-align:left;border-collapse:collapse;line-height:1.5}
+td,th{padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500;background:#101620}
+td:first-child{color:var(--ink);font-weight:580}
+td i{display:inline-block;width:22px;height:22px;vertical-align:middle;border:1px solid #ffffff24;border-radius:5px;margin-right:10px}
+#identity td:last-child,#formats td:last-child{white-space:nowrap}
+.marks,.refs,.scenes,.pets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0}
+.marks a,.pets a,.scenes a,.refs a{background:#101620;position:relative;border-radius:9px;overflow:hidden}
+.marks a{display:grid;grid-template-rows:92px 32px;place-items:center}
+.marks img{max-width:76%;max-height:60px}
+.marks a:first-child img{width:172px}
+.marks a:last-child img{width:72px;margin-left:20%}
+.marks a:last-child:before{content:'';position:absolute;top:calc(46px - 28.36px);height:56.72px;left:0;right:calc(40% + 35px);background:#398bff}
+.refs img,.scenes img,.pets img{width:100%;display:block}
+.refs img{aspect-ratio:1/1.16;object-fit:contain;background:#000}
+.refs span{position:absolute;top:8px;left:10px;font-size:13px;color:white}
+.pets img{height:180px;object-fit:cover;object-position:50% 30%}
+.pets a:last-child img{object-fit:contain}
+.example{display:block;margin:24px 0}
+.example img{width:100%;display:block;border-radius:9px}
+.specimen{border-radius:10px;padding:34px;background:linear-gradient(90deg,#090d13bd,transparent),url(brand/9101.webp) center/cover}
+.specimen strong{display:block;font-size:clamp(50px,7vw,100px)}
+.specimen span{color:var(--ink);font-weight:500}
+#status{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:11px 18px;background:#edf3fb;color:#090d13;font-size:14px;border-radius:8px;box-shadow:0 8px 20px #0005}
+#status:empty,[hidden]{display:none}
+@media(max-width:950px){
+ main{display:block}nav{display:flex;position:static;gap:20px;overflow-x:auto;padding:14px 0;border-bottom:1px solid var(--line)}nav a{white-space:nowrap;gap:5px}
+ .hero{background-position:center,calc(50% + 26vw) 25%,center}
+ .hero p,#hint{max-width:52%}
+}
+@media(max-width:680px){
+ header .wrap{height:56px}header img{width:95px}header a{font-size:13px}
+ .brand span{display:none}
+ .hero{background:linear-gradient(0deg,#090d13 39%,#090d13aa 57%,transparent 88%),url(brand/3609.webp) calc(50% + 18vw) 0 / auto 51% no-repeat,url(brand/1657.webp) center/cover}
+ .hero .wrap{padding:174px 0 22px}
+ h1{font-size:clamp(54px,13vw,78px)}
+ .hero p,#hint{max-width:100%}.hero p{font-size:15px;margin-bottom:16px}
+ .actions a,.actions button{font-size:13px;min-height:40px;padding:9px;flex:auto}
+ #share{flex-basis:100%}
+ .actions{gap:6px}body{font-size:15px}
+ section{padding:29px 0 20px}h2{gap:8px}
+ .table table{font-size:13px}td,th{padding:10px 7px}
+ .marks{grid-template-columns:1fr 1fr}.marks a:first-child{grid-column:span 2}
+ .refs{gap:5px}.refs span{top:0;left:3px;font-size:10px}
+ .pets img{height:105px}.specimen{padding:22px}
+}
+</style></head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="brand/logo.svg" alt="GAMED"><span>SMM Studio</span></a><a href="index.html">← Back to Studio</a></div></header>
+<div class="hero"><div class="wrap"><h1>AI BRAND<br>GUIDE</h1>
+<p>Create GAMED illustrations and banners with your AI agent using the original brand assets and templates.</p>
+<div class="actions"><button id="share" hidden>Copy guide link</button><!--ZIP--><a href="how-to.html">How to &amp; restrictions</a><a href="GAMED.md" download>Download Markdown ↓</a></div>
+<p id="hint"><!--OFFLINE--></p>
+</div></div>
+<main class="wrap"><nav aria-label="Guide sections"><!--NAV--></nav><article><!--CONTENT--></article></main>
+<div role="status" id="status"></div>
+<script>
+const share=document.getElementById('share'),statusBox=document.getElementById('status')
+let timer
+async function copy(txt){
+ try{await navigator.clipboard.writeText(txt)}
+ catch{
+  const area=document.createElement('textarea')
+  area.value=txt;area.style.position='fixed';area.style.top='0';document.body.append(area);area.select()
+  const ok=document.execCommand('copy');area.remove()
+  if(!ok){prompt('Copy this text manually',txt);return}
+ }
+ statusBox.textContent='Copied';clearTimeout(timer);timer=setTimeout(()=>statusBox.textContent='',2100)
+}
+const hosted=/^https?:$/.test(location.protocol)&&!['localhost','127.0.0.1','[::1]'].includes(location.hostname)
+const url=new URL('agents.html',location.href).href
+if(hosted)document.getElementById('hint').textContent='Share the link with an agent that can access this site. Otherwise, send the ZIP file.'
+else share.textContent='Copy brief'
+share.hidden=false
+share.onclick=()=>copy(hosted?url:document.querySelector('#start code').textContent.trim())
+for(const pre of document.querySelectorAll('pre')){
+ const b=document.createElement('button');b.textContent='Copy';b.className='copy'
+ b.onclick=()=>copy(pre.querySelector('code').textContent.trim());pre.append(b)
+}
+const sections=[...document.querySelectorAll('section')],links=document.querySelectorAll('nav a')
+function current(){
+ const n=sections.reduce((j,s,i)=>s.getBoundingClientRect().top<=100?i:j,0)
+ links.forEach((a,i)=>a.classList.toggle('active',i===n))
+}
+addEventListener('scroll',current,{passive:true});current()
+</script></body></html>

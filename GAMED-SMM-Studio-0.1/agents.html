@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAMED · AI Brand Guide</title>
+<meta name="description" content="GAMED brand assets, visual references and instructions for creating illustrations and banners in SMM Studio.">
+<link rel="alternate" type="text/markdown" href="GAMED.md">
+<style>
+@font-face{font-family:Inter;src:url(brand/Inter.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:Display;src:url(brand/Display.woff2);font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--muted:#a3b2c5;--line:#25303e;--ice:#82bcff;--ink:#edf3fb}
+body{margin:0;background:#090d13;font:16px/1.65 Inter,sans-serif;color:#c6d1de}
+.wrap{width:min(1160px,91%);margin:auto}
+header{background:#101620;border-bottom:1px solid var(--line)}
+header .wrap,.actions,header a{display:flex;align-items:center;gap:12px}
+header .wrap{height:68px;justify-content:space-between}
+header img{width:120px}
+header a{font-size:14px;font-weight:550;color:var(--ink)}
+a{color:var(--ice);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px;color:white}
+:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+.hero{background:linear-gradient(90deg,#090d13 0%,#090d13d9 35%,transparent 72%),url(brand/3609.webp) calc(50% + min(23vw, 340px)) 29% / auto 145% no-repeat,url(brand/1657.webp) center/cover;border-bottom:1px solid var(--line)}
+.hero .wrap{padding:53px 0 42px}
+h1,.specimen strong{font:clamp(72px,8.35vw,114px)/.8 Display,sans-serif;margin:0 0 14px -.02em;padding:.06em .13em .08em 0;letter-spacing:0;background:linear-gradient(#def4ff 16%,white 74%) 0 .06em/100% .8em repeat-y;background-clip:text;color:transparent;width:fit-content}
+.hero p{font-size:17px;font-weight:500;max-width:485px;margin:12px 0 24px;color:var(--ink)}
+.actions{flex-wrap:wrap;gap:9px}
+button,.actions a{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 15px;border-radius:8px;font:600 14px Inter,sans-serif;color:var(--ink);border:1px solid #3a485a;background:#151e2b}
+button:hover,.actions a:hover{background:#253449;text-decoration:none}
+.actions .primary{background:#236fd8;border-color:#398bff;color:white}
+.actions .primary:hover{background:#185dbb}
+#hint{font-size:13px;font-weight:400;color:#bcc9d8;line-height:1.55;max-width:490px;margin:14px 0 0}
+main{display:grid;grid-template-columns:244px minmax(0,1fr);gap:clamp(35px,6vw,90px);padding-bottom:80px}
+nav{position:sticky;top:24px;padding-top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto}
+nav a{display:flex;gap:12px;align-items:baseline;color:var(--muted);font-size:14px;line-height:1.4;padding:10px 0}
+nav span,h2 span{color:var(--ice);font:600 12px Inter;letter-spacing:.06em}
+nav a.active{color:white;font-weight:650}
+article{min-width:0;max-width:840px}
+section{padding:44px 0 31px;border-bottom:1px solid var(--line)}
+h2,h3,strong{color:var(--ink)}
+h2{display:flex;gap:15px;align-items:baseline;font-size:clamp(26px,3vw,37px);line-height:1.13;letter-spacing:-.04em;margin:0 0 24px;font-weight:680}
+h3{margin:32px 0 8px;line-height:1.25;font-size:21px;letter-spacing:-.025em}
+p,li{margin:13px 0}
+ol,ul{padding-left:23px}
+li::marker{color:var(--ice)}
+pre{position:relative;background:#101923;border:1px solid var(--line);border-radius:11px;padding:49px 20px 20px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;color:#dce7f3;margin:20px 0}
+code{font:14px/1.65 Menlo,monospace}
+pre .copy{position:absolute;top:8px;right:9px;font-size:12px;padding:6px 10px;min-height:30px}
+.table{overflow:auto}
+table{width:100%;font-size:14px;text-align:left;border-collapse:collapse;line-height:1.5}
+td,th{padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500;background:#101620}
+td:first-child{color:var(--ink);font-weight:580}
+td i{display:inline-block;width:22px;height:22px;vertical-align:middle;border:1px solid #ffffff24;border-radius:5px;margin-right:10px}
+#identity td:last-child,#formats td:last-child{white-space:nowrap}
+.marks,.refs,.scenes,.pets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0}
+.marks a,.pets a,.scenes a,.refs a{background:#101620;position:relative;border-radius:9px;overflow:hidden}
+.marks a{display:grid;grid-template-rows:92px 32px;place-items:center}
+.marks img{max-width:76%;max-height:60px}
+.marks a:first-child img{width:172px}
+.marks a:last-child img{width:72px;margin-left:20%}
+.marks a:last-child:before{content:'';position:absolute;top:calc(46px - 28.36px);height:56.72px;left:0;right:calc(40% + 35px);background:#398bff}
+.refs img,.scenes img,.pets img{width:100%;display:block}
+.refs img{aspect-ratio:1/1.16;object-fit:contain;background:#000}
+.refs span{position:absolute;top:8px;left:10px;font-size:13px;color:white}
+.pets img{height:180px;object-fit:cover;object-position:50% 30%}
+.pets a:last-child img{object-fit:contain}
+.example{display:block;margin:24px 0}
+.example img{width:100%;display:block;border-radius:9px}
+.specimen{border-radius:10px;padding:34px;background:linear-gradient(90deg,#090d13bd,transparent),url(brand/9101.webp) center/cover}
+.specimen strong{display:block;font-size:clamp(50px,7vw,100px)}
+.specimen span{color:var(--ink);font-weight:500}
+#status{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:11px 18px;background:#edf3fb;color:#090d13;font-size:14px;border-radius:8px;box-shadow:0 8px 20px #0005}
+#status:empty,[hidden]{display:none}
+@media(max-width:950px){
+ main{display:block}nav{display:flex;position:static;gap:20px;overflow-x:auto;padding:14px 0;border-bottom:1px solid var(--line)}nav a{white-space:nowrap;gap:5px}
+ .hero{background-position:center,calc(50% + 26vw) 25%,center}
+ .hero p,#hint{max-width:52%}
+}
+@media(max-width:680px){
+ header .wrap{height:56px}header img{width:95px}header a{font-size:13px}
+ .brand span{display:none}
+ .hero{background:linear-gradient(0deg,#090d13 39%,#090d13aa 57%,transparent 88%),url(brand/3609.webp) calc(50% + 18vw) 0 / auto 51% no-repeat,url(brand/1657.webp) center/cover}
+ .hero .wrap{padding:174px 0 22px}
+ h1{font-size:clamp(54px,13vw,78px)}
+ .hero p,#hint{max-width:100%}.hero p{font-size:15px;margin-bottom:16px}
+ .actions a,.actions button{font-size:13px;min-height:40px;padding:9px;flex:auto}
+ #share{flex-basis:100%}
+ .actions{gap:6px}body{font-size:15px}
+ section{padding:29px 0 20px}h2{gap:8px}
+ .table table{font-size:13px}td,th{padding:10px 7px}
+ .marks{grid-template-columns:1fr 1fr}.marks a:first-child{grid-column:span 2}
+ .refs{gap:5px}.refs span{top:0;left:3px;font-size:10px}
+ .pets img{height:105px}.specimen{padding:22px}
+}
+</style></head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="brand/logo.svg" alt="GAMED"><span>SMM Studio</span></a><a href="index.html">← Back to Studio</a></div></header>
+<div class="hero"><div class="wrap"><h1>AI BRAND<br>GUIDE</h1>
+<p>Create GAMED illustrations and banners with your AI agent using the original brand assets and templates.</p>
+<div class="actions"><button id="share" hidden>Copy guide link</button><a class="primary" href="GAMED-Agent-Kit.zip" download>Download ZIP ↓</a><a href="how-to.html">How to &amp; restrictions</a><a href="GAMED.md" download>Download Markdown ↓</a></div>
+<p id="hint">Send the ZIP file with your brief. This local link only works on this computer.</p>
+</div></div>
+<main class="wrap"><nav aria-label="Guide sections"><a href="#start"><span>01</span>Brief your agent</a><a href="#identity"><span>02</span>Logo and color</a><a href="#type"><span>03</span>Typography</a><a href="#formats"><span>04</span>Formats and layout</a><a href="#lark"><span>05</span>Lark banners</a><a href="#characters"><span>06</span>Characters</a><a href="#comparison"><span>07</span>Chun-Li comparison</a><a href="#art"><span>08</span>Backgrounds and mascot</a><a href="#export"><span>09</span>Assembly and export</a></nav><article><section id="start"><h2><span>01</span>Brief your agent</h2><p>Read <a href="how-to.html">How to &amp; restrictions</a> or the <a href="HOW-TO.md">plain Markdown version</a> first. These rules apply to every layout, including older example projects.</p>
+<h3>How to</h3>
+<ul>
+<li><strong>Start with H · Holidays.</strong> Choose the occasion, then LinkedIn or Lark. Prefer an abstract, character-free banner. Use a quiet scene if it helps identify the occasion.</li>
+<li><strong>Keep the greeting direct.</strong> One headline and one short wish are enough. Confirm the local date, spelling and greeting before publishing.</li>
+<li><strong>Check the crop.</strong> Keep the logo clear and flags fully visible. Read the banner at phone size.</li>
+</ul>
+<h3>Restrictions</h3>
+<ul>
+<li><strong>No game characters</strong> in greetings or posts for official, traditional or religious holidays. Never use Kratos in religious content.</li>
+<li><strong>Mascot only as a last resort</strong> for an informal greeting. Keep H · Holidays and G · Lark banners character-free.</li>
+<li><strong>Avoid “GAMERS”.</strong> Never use “геймеры” on CIS banners. Try “players”, “our community” or address the audience directly.</li>
+</ul>
+<h3>Using Studio</h3>
+<ul>
+<li><strong>Choose a format.</strong> The three “in” presets are LinkedIn landscape, square and portrait. A–F also support Lark. Replace the sample copy in Update, Event and Hiring.</li>
+<li><strong>Choose a layout.</strong> G has six Lark layouts. H has six occasions in Abstract and Scenic styles for LinkedIn and Lark. Select <strong>All templates</strong> to return.</li>
+<li><strong>Frame the artwork.</strong> Use <strong>+</strong> to upload an image. Drag the selected layer to move it. Formats share copy and images. Each size keeps its own framing and headline size.</li>
+<li><strong>Arrange a series.</strong> Use the arrows to reorder cards. Set the segment number for an individual card or select <strong>Auto</strong> to follow the series order.</li>
+<li><strong>Export.</strong> Select <strong>Download PNG</strong> for the current design or the adjacent arrow for ZIP options. The safe area guide stays out of exports.</li>
+<li><strong>Manage projects.</strong> Studio autosaves in this browser. Use the arrow beside <strong>Download PNG</strong> to <strong>Save project</strong> as a JSON file or <strong>Open project</strong> from a backup.</li>
+</ul>
+<p>Specify the platform, dimensions, exact copy, language and deliverables. Attach any character art or subject references you already have. If your agent can open the guide and its linked files, share the page URL. Otherwise, send the ZIP file or its extracted contents.</p>
+<pre><code class="language-text">Read HOW-TO.md and the GAMED brand guide. Use H · Holidays with no characters for greetings. Open the relevant references. Create a [banner / illustration] for [platform] at [width × height] px. Subject: [subject]. Use this exact copy in [language]: [copy]. Follow GAMED’s color and typography rules. Use the original SVG wherever the layout calls for a logo. Check the result at its final size and return a PNG. For a banner, also return an editable Studio JSON project. For a new game character, use Nano Banana 3 via Higgsfield MCP with the nine references in order. Include the prompt and generation settings.
+</code></pre>
+<p><strong>For agents.</strong> For a banner, start with the logo, typography, format and export sections. For a game character, use Nano Banana 3 on Higgsfield and open the nine reference JPGs in order. For a mascot or background, use the separate examples in the corresponding section. The starter project contains sample copy. Never invent dates, partners, job openings or announcement details.</p>
+<p><a href="brand/manifest.json">Asset manifest and dimensions</a> · <a href="brand/project.json">Studio starter project</a> · <a href="index.html">Open Studio</a></p>
+<p>Resolve local links relative to the folder containing GAMED.md. On the web, resolve links relative to the document URL. If you cannot retrieve the assets, request the kit. If the original mark or font is missing, reserve space for it and identify what you need to finish the layout.</p>
+</section>
+<section id="identity"><h2><span>02</span>Logo and color</h2><div class="marks"><a href="brand/logo.svg" download><img src="brand/logo.svg" alt="GAMED"><small>Wordmark · SVG ↓</small></a><a href="brand/9000.svg" download><img src="brand/9000.svg" alt="G"><small>Mark · SVG ↓</small></a><a href="brand/end.svg" download><img src="brand/end.svg" alt="Ribbon end"><small>Ribbon end · SVG ↓</small></a></div><p>Use the <a href="brand/logo.svg">full white GAMED wordmark</a> when introducing the brand. Use the <a href="brand/9000.svg">compact G</a> for avatars and internal communications where the audience already knows GAMED. Place the logo in a quiet, high-contrast area. Aim for clear space equal to the logo’s height on every side, with a minimum of 35% of its height.</p>
+<p>Preserve the original proportions, slant, cutouts and spark. Never typeset the wordmark or ask an image model to redraw it. Keep the SVG upright at its original aspect ratio. Avoid outlines, glows, gradients, orbits, fine lines and decorative dots around the logo.</p>
+<p>The <a href="brand/end.svg">blue ribbon end</a> completes a short caption strip. Extend the straight section on the left while preserving the end shape. In template A, place the entire ribbon behind the character and the caption above both layers. Preserve the character’s original transparency when moving or scaling it. Use the original logo for brand identification.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Role</th>
+<th>HEX</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Main background</td>
+<td><i style="background:#090D13"></i><code>#090D13</code></td>
+</tr>
+<tr>
+<td>Dark surface</td>
+<td><i style="background:#101620"></i><code>#101620</code></td>
+</tr>
+<tr>
+<td>Solid background</td>
+<td><i style="background:#151517"></i><code>#151517</code></td>
+</tr>
+<tr>
+<td>Blue accent</td>
+<td><i style="background:#398BFF"></i><code>#398BFF</code></td>
+</tr>
+<tr>
+<td>Cool highlight</td>
+<td><i style="background:#82BCFF"></i><code>#82BCFF</code></td>
+</tr>
+<tr>
+<td>Primary text</td>
+<td><i style="background:#EDF3FB"></i><code>#EDF3FB</code></td>
+</tr>
+<tr>
+<td>Secondary text</td>
+<td><i style="background:#91A0B3"></i><code>#91A0B3</code></td>
+</tr>
+<tr>
+<td>Divider</td>
+<td><i style="background:#25303E"></i><code>#25303E</code></td>
+</tr>
+<tr>
+<td>Warm detail</td>
+<td><i style="background:#C9AE7A"></i><code>#C9AE7A</code></td>
+</tr>
+<tr>
+<td>White logo</td>
+<td><i style="background:#FFFFFF"></i><code>#FFFFFF</code></td>
+</tr>
+</tbody></table></div>
+<p>Use light text on dark backgrounds. Reserve blue for the main accent. Use warm highlights sparingly to distinguish materials in an illustration.</p>
+</section>
+<section id="type"><h2><span>03</span>Typography</h2><div class="specimen"><strong>PRODUCT<br>REVIEW</strong><span>24 January · 15:00 UTC</span></div><p><strong>Headlines.</strong> <a href="brand/Display.woff2">Roboto Flex ExtraBold · Display.woff2</a> contains the Studio headline settings. When using the original variable font, set wght 800, wdth 44, slnt −10, GRAD −200 and opsz 124. The supplied font already includes these settings. Avoid extra slant, horizontal compression and synthetic bold.</p>
+<ul>
+<li>Use uppercase, zero tracking and a line height of 80% of the font size. Break headlines into one to three lines at natural phrase boundaries. At 124 px, the test word LOGO should measure about 220 px wide with an 88 px cap height.</li>
+<li>Overlay a vertical gradient from #BDE9FF to #FFFFFF at 50% opacity on white. Restart the gradient on every line, including automatic wraps. Measure from the top of each line’s capital letters to its baseline. Use #DEF4FF at 16% and #FFFFFF at 74% of that height. Clip the fill to the letters.</li>
+<li>Use Display for large dates and ribbon text. Set descriptions, times, locations and supporting text in <a href="brand/Inter.woff2">Inter</a>, in sentence case at weights 400–650. Darken the background behind text when highlights reduce contrast.</li>
+</ul>
+<pre><code class="language-css">@font-face { font-family: GamedDisplay; src: url(&quot;brand/Display.woff2&quot;) format(&quot;woff2&quot;); }
+@font-face { font-family: Inter; src: url(&quot;brand/Inter.woff2&quot;) format(&quot;woff2&quot;); font-weight: 100 900; }
+.headline {
+  font: normal 124px/.8 GamedDisplay, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  font-synthesis: none;
+  padding: .08em .12em;
+  color: #fff;
+}
+@supports (background-clip: text) {
+  .headline {
+    background: linear-gradient(#def4ff 16%, #fff 74%) 0 .08em / 100% .8em repeat-y;
+    background-clip: text;
+    color: transparent;
+  }
+}
+</code></pre>
+<p>This CSS assumes the stylesheet sits beside GAMED.md. Use the Studio renderer to match the exact metrics and gradient. Font licenses are included for <a href="brand/Display.txt">Display</a> and <a href="brand/Inter.txt">Inter</a>.</p>
+</section>
+<section id="formats"><h2><span>04</span>Formats and layout</h2><p>Choose a canvas size first. Reserve space for the headline when generating the background. Build the image from back to front with the background, optional subtle coordinate grid, character, text and white logo. Keep a single focal point and place lighting effects behind the text. For angled cuts, use 20° on small details and 10° on large shapes.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Key</th>
+<th>PNG size (px)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Post</td>
+<td>post</td>
+<td>1080 × 1350</td>
+</tr>
+<tr>
+<td>Stories</td>
+<td>story</td>
+<td>1080 × 1920</td>
+</tr>
+<tr>
+<td>Banner</td>
+<td>wide</td>
+<td>1920 × 1080</td>
+</tr>
+<tr>
+<td>LinkedIn · 1.91:1</td>
+<td>linkedin</td>
+<td>1200 × 627</td>
+</tr>
+<tr>
+<td>LinkedIn · 1:1</td>
+<td>square</td>
+<td>1200 × 1200</td>
+</tr>
+<tr>
+<td>LinkedIn · 4:5</td>
+<td>portrait</td>
+<td>1200 × 1500</td>
+</tr>
+<tr>
+<td>Lark · 8:3</td>
+<td>lark</td>
+<td>4096 × 1536</td>
+</tr>
+</tbody></table></div>
+<p>Studio’s safe area guide marks a 5% inset on each side. For Stories, allow 250 px at the top, 270 px at the bottom and about 60 px on each side. Guides stay out of exports. Check the crop, face, hands, ribbons, antennae and text contrast in every format.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Template</th>
+<th>Use case</th>
+<th>Composition</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A · Poster</td>
+<td>Event or live stream</td>
+<td>Logo at the top, large headline and branded ribbon. Place the character on the right in landscape layouts.</td>
+</tr>
+<tr>
+<td>B · Series</td>
+<td>Tutorial</td>
+<td>Use 1–6 cards with consistent numbering, one action per step and up to two lines of explanation.</td>
+</tr>
+<tr>
+<td>C · Question</td>
+<td>Community post</td>
+<td>Pair a short question and category with a mascot reaction. Leave clear space above the antennae.</td>
+</tr>
+<tr>
+<td>D · Update</td>
+<td>Product news</td>
+<td>Include the edition, headline and short tagline. In landscape layouts, place the G or character on the right.</td>
+</tr>
+<tr>
+<td>E · Event</td>
+<td>Meeting</td>
+<td>Put the date on a blue label and include the event name, time and location.</td>
+</tr>
+<tr>
+<td>F · Hiring</td>
+<td>Job opening</td>
+<td>Include hiring status, role and work arrangement. Verify the team name and working conditions.</td>
+</tr>
+<tr>
+<td>G · Lark banners</td>
+<td>Internal announcement</td>
+<td>Six character-free layouts, available only at 4096 × 1536.</td>
+</tr>
+<tr>
+<td>H · Holidays</td>
+<td>Greetings</td>
+<td>Six occasions, two styles and four sizes. No characters.</td>
+</tr>
+</tbody></table></div>
+<h3>H · Holidays</h3>
+<p>Choose <strong>Holidays</strong> for Christmas, New Year, Eid Al Etihad, Ramadan, Eid Al Fitr and Eid Al Adha. Start with <strong>Abstract</strong>. <strong>Scenic</strong> offers a second composition for each occasion. Use <code>project.t = &quot;H&quot;</code>, set <code>project.pos.H</code> to the index below and choose <code>linkedin</code>, <code>square</code>, <code>portrait</code> or <code>lark</code> for <code>project.f</code>. Keep <code>hero</code> set to <code>&quot;none&quot;</code> and <code>grid</code> off. Edit the headline and greeting line in the selected page. The caption limit is 80 characters. The four sizes share copy and save framing separately.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Occasion</th>
+<th>Abstract index</th>
+<th>Scenic index</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Christmas</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td>New Year</td>
+<td>1</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Eid Al Etihad</td>
+<td>2</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Ramadan</td>
+<td>3</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Eid Al Fitr</td>
+<td>4</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Eid Al Adha</td>
+<td>5</td>
+<td>11</td>
+</tr>
+</tbody></table></div>
+<a class="example" href="brand/social.jpg"><img src="brand/social.jpg" alt="Update, Event and Hiring examples in landscape and square formats"></a>
+</section>
+<section id="lark"><h2><span>05</span>Lark banners</h2><p><strong>Use G by default for internal announcements.</strong> The canvas is 4096 × 1536 px (8:3). Use a clear headline, the white vector logo, a short caption and a quiet background. Leave out characters, mascots, decorative arcs and extra effects. Keep the grid off by default. Templates A–F also support 8:3 exports and retain their own compositions.</p>
+<a class="example" href="brand/lark.jpg"><img src="brand/lark.jpg" alt="Six Lark layouts in reading order, left to right and top to bottom"></a>
+<ol>
+<li><strong>Centered.</strong> Place the logo above a large centered title, with the time below. Works well for all-hands meetings.</li>
+<li><strong>Split date.</strong> Set the topic on the left and a prominent date with the time on the right. Put the date in <code>tag</code>.</li>
+<li><strong>Right aligned.</strong> Keep the brightest part of the background on the left. Align the logo, headline and details to the right.</li>
+<li><strong>Brand mark.</strong> Place a large white G on the left and a welcome message on the right over solid #151517.</li>
+<li><strong>Lower left.</strong> Set the logo at the top and the edition and title near the bottom left. Keep the light on the right.</li>
+<li><strong>Ribbon.</strong> Set the headline on the left with a short ribbon caption below it. Place details at the bottom right. Leave <code>tag</code> empty to hide the ribbon.</li>
+</ol>
+<p>For manual layouts, use a 2880 × 1080 coordinate system scaled by 4096/2880. The left and right guides sit at x = 155 and 2725. Layout 1 centers its title at (1440, 537) in a maximum area of 2480 × 493. In layout 4, the mark measures 735 × 588 and starts at (155, 246). The text starts at x = 1190. See the <a href="brand/paint.js">rendering code</a> for exact placements.</p>
+</section>
+<section id="characters"><h2><span>06</span>Characters</h2><h3>Studio library</h3>
+<div class="scenes"><a href="brand/9203.webp"><img loading="lazy" src="brand/9203.webp" alt="Lara Croft"></a><a href="brand/9202.webp"><img loading="lazy" src="brand/9202.webp" alt="Kratos"></a><a href="brand/9204.webp"><img loading="lazy" src="brand/9204.webp" alt="Geralt of Rivia"></a></div><p>The current Nano Banana 3 examples include <a href="brand/9203.webp">Lara Croft</a>, <a href="brand/9202.webp">Kratos</a> and <a href="brand/9204.webp">Geralt of Rivia</a>. Use their silhouettes to check how well an illustration reads at post size.</p>
+<p>In templates A through F, open <strong>Character or mark</strong>. Choose <strong>Illustrations</strong> for game characters and the GAMED mark or <strong>Mascot</strong> for the nine original poses and eight seasonal variants. Select <strong>All</strong> to browse the full category. Switching categories keeps the current artwork on the canvas until you select a replacement. For an editable project, set <code>hero</code> to the corresponding ID as a string. Each name below links to the transparent WebP used in Studio. Keep template G character-free.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Character</th>
+<th>Game</th>
+<th>Hero ID</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="brand/1645.webp">Wraith</a></td>
+<td>Apex Legends</td>
+<td><code>1645</code></td>
+</tr>
+<tr>
+<td><a href="brand/2254.webp">Shadowheart</a></td>
+<td>Baldur’s Gate 3</td>
+<td><code>2254</code></td>
+</tr>
+<tr>
+<td><a href="brand/3609.webp">Crystal Maiden</a></td>
+<td>Dota 2</td>
+<td><code>3609</code></td>
+</tr>
+<tr>
+<td><a href="brand/7765.webp">The Merchant</a></td>
+<td>Resident Evil 4</td>
+<td><code>7765</code></td>
+</tr>
+<tr>
+<td><a href="brand/7853.webp">Engineer</a></td>
+<td>Team Fortress 2</td>
+<td><code>7853</code></td>
+</tr>
+<tr>
+<td><a href="brand/7925.webp">Illidan Stormrage</a></td>
+<td>World of Warcraft</td>
+<td><code>7925</code></td>
+</tr>
+<tr>
+<td><a href="brand/8423.webp">The Lich King</a></td>
+<td>World of Warcraft</td>
+<td><code>8423</code></td>
+</tr>
+<tr>
+<td><a href="brand/9201.webp">Chun-Li</a></td>
+<td>Street Fighter</td>
+<td><code>9201</code></td>
+</tr>
+<tr>
+<td><a href="brand/9202.webp">Kratos</a></td>
+<td>God of War Ragnarök</td>
+<td><code>9202</code></td>
+</tr>
+<tr>
+<td><a href="brand/9203.webp">Lara Croft</a></td>
+<td>Tomb Raider</td>
+<td><code>9203</code></td>
+</tr>
+<tr>
+<td><a href="brand/9204.webp">Geralt of Rivia</a></td>
+<td>The Witcher 3: Wild Hunt</td>
+<td><code>9204</code></td>
+</tr>
+<tr>
+<td><a href="brand/9205.webp">Master Chief</a></td>
+<td>Halo Infinite</td>
+<td><code>9205</code></td>
+</tr>
+<tr>
+<td><a href="brand/9208.webp">Arjun Devraj</a></td>
+<td>Saros</td>
+<td><code>9208</code></td>
+</tr>
+<tr>
+<td><a href="brand/9209.webp">Kliff</a></td>
+<td>Crimson Desert</td>
+<td><code>9209</code></td>
+</tr>
+<tr>
+<td><a href="brand/9210.webp">Grace Ashcroft</a></td>
+<td>Resident Evil Requiem</td>
+<td><code>9210</code></td>
+</tr>
+<tr>
+<td><a href="brand/9211.webp">Leon S. Kennedy</a></td>
+<td>Resident Evil Requiem</td>
+<td><code>9211</code></td>
+</tr>
+</tbody></table></div>
+<h3>Seasonal collections</h3>
+<p>For a holiday greeting, use H · Holidays. To browse seasonal assets separately, open <strong>All</strong> under <strong>Mascot</strong> or <strong>Background</strong> and select <strong>Christmas</strong>, <strong>New Year</strong> or <strong>UAE</strong>. The UAE collection includes Eid Al Etihad, Ramadan, Eid Al Fitr and Eid Al Adha. Use only backgrounds for H · Holidays and G · Lark banners. Seasonal game artwork is reserved for unrelated gameplay content. Its presence in the library does not make it appropriate for a greeting. Keep the UAE flag fully visible. Check the occasion and greeting before export, especially for the two Eids.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Occasion</th>
+<th>Mascot · informal use only</th>
+<th>Background · bg ID</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Christmas</td>
+<td><a href="brand/9501.webp">Gift Surprise</a> · 9501</td>
+<td><a href="brand/9401.webp">Frostbound Lodge</a> · 9401</td>
+</tr>
+<tr>
+<td>Christmas</td>
+<td><a href="brand/9502.webp">Tree Trimming</a> · 9502</td>
+<td><a href="brand/9402.webp">The Winter Tree</a> · 9402</td>
+</tr>
+<tr>
+<td>New Year</td>
+<td><a href="brand/9503.webp">Midnight Spark</a> · 9503</td>
+<td><a href="brand/9403.webp">Midnight in Dubai</a> · 9403</td>
+</tr>
+<tr>
+<td>New Year</td>
+<td><a href="brand/9504.webp">Countdown</a> · 9504</td>
+<td><a href="brand/9404.webp">The Countdown</a> · 9404</td>
+</tr>
+<tr>
+<td>Eid Al Etihad</td>
+<td><a href="brand/9505.webp">Flag Wave</a> · 9505</td>
+<td><a href="brand/9405.webp">Union Peak</a> · 9405</td>
+</tr>
+<tr>
+<td>Ramadan</td>
+<td><a href="brand/9506.webp">Lantern Glow</a> · 9506</td>
+<td><a href="brand/9406.webp">Lantern at Dusk</a> · 9406</td>
+</tr>
+<tr>
+<td>Eid Al Fitr</td>
+<td><a href="brand/9507.webp">Eid Treats</a> · 9507</td>
+<td><a href="brand/9407.webp">Evening Courtyard</a> · 9407</td>
+</tr>
+<tr>
+<td>Eid Al Adha</td>
+<td><a href="brand/9508.webp">Coffee Welcome</a> · 9508</td>
+<td><a href="brand/9408.webp">Oasis at Dawn</a> · 9408</td>
+</tr>
+</tbody></table></div>
+<p>Set <code>hero</code> and <code>bg</code> to the chosen IDs as strings. Clear the page’s <code>crop</code> object when starting a new composition so Studio can frame each scene for the selected format. The manifest includes an <code>occasion</code> field for seasonal assets. For a seasonal mascot, follow the three-reference workflow below. For a scene, follow the background instructions below and leave room for copy on the left.</p>
+<h3>Default model for new characters</h3>
+<p>Use <strong>Nano Banana 3</strong> (<code>nano_banana_3</code>) through Higgsfield MCP by default for new GAMED game characters. Set portrait 4:5, 2K, PNG, transparent background and one character per image. Keep the nine separate style references in order from 01 to 09. Use the existing character and game names.</p>
+<p>For an approved illustration on black, run <strong>Remove Background</strong> on the saved image. Inspect both light and dark previews, especially hair, straps, weapons and gaps between limbs. Save the original, the transparent PNG and the prompt separately. Preserve character IDs when replacing artwork.</p>
+<h3>Painting references</h3>
+<p>Use the <a href="brand/original.png">original Chun-Li illustration</a> as the painting reference for <strong>Characters 2.0</strong>. Higgsfield used Nano Banana Pro at 2K for Chun-Li (1856 × 2304) and 1K for Illidan (1408 × 768). Both used the same nine images in the same order. Attach them as individual files in numerical order, reading left to right across each row.</p>
+<div class="refs"><a href="brand/01.jpg"><img loading="lazy" src="brand/01.jpg" alt="Reference 01"><span>01</span></a><a href="brand/02.jpg"><img loading="lazy" src="brand/02.jpg" alt="Reference 02"><span>02</span></a><a href="brand/03.jpg"><img loading="lazy" src="brand/03.jpg" alt="Reference 03"><span>03</span></a><a href="brand/04.jpg"><img loading="lazy" src="brand/04.jpg" alt="Reference 04"><span>04</span></a><a href="brand/05.jpg"><img loading="lazy" src="brand/05.jpg" alt="Reference 05"><span>05</span></a><a href="brand/06.jpg"><img loading="lazy" src="brand/06.jpg" alt="Reference 06"><span>06</span></a><a href="brand/07.jpg"><img loading="lazy" src="brand/07.jpg" alt="Reference 07"><span>07</span></a><a href="brand/08.jpg"><img loading="lazy" src="brand/08.jpg" alt="Reference 08"><span>08</span></a><a href="brand/09.jpg"><img loading="lazy" src="brand/09.jpg" alt="Reference 09"><span>09</span></a></div>
+<p>Use the references to guide the painting technique. Preserve the selected character’s face, costume, equipment and palette. Aim for natural anatomy, a recognizable silhouette and a clear action. For portraits, use a frontal or slightly low viewpoint. Combine broad painted planes, visible brushwork, soft skin transitions and selective sharp details. Use a cool key light, neutral fill and short cyan highlights along the edges. A warm rim accent can help distinguish individual materials. Avoid plastic gloss and continuous neon outlines.</p>
+<h3>Production prompt</h3>
+<p>Download the <a href="brand/nano-banana-3.txt">Nano Banana 3 prompt</a>. Fill in the three bracketed fields. Specify the exact outfit, expression, action, pose and signature equipment. Crop the full character in Studio after generation.</p>
+<pre><code class="language-text">Create a single full-body promotional illustration of [CHARACTER] from [GAME]. Preserve the character’s facial features, natural proportions, costume, colors and signature equipment. Use the supplied nine illustrations only to guide the painting technique. Paint ONE character only. Hand-painted stylized semi-realism, visible textured brushstrokes on hair, skin and fabric, sculpted volumes with soft transitions, crisp focal details, matte surfaces and restrained specular highlights. Cool key light, neutral fill, subtle cyan rim light on selected edges. [ACTION AND POSE] Vertical portrait composition, full figure, strong readable silhouette at banner scale. Keep both hands anatomically clear and separate from the face. Keep fingertips, hair, equipment and boots fully inside the frame with 10% breathing room. Isolate on a transparent background with clean alpha. No scenery, floor, shadow on the ground, typography, logo, decorative graphics or additional characters. No border, no collage. Match the painterly treatment in the examples closely.
+</code></pre>
+<h3>Historical Nano Banana Pro control</h3>
+<p>The <a href="brand/baseline.txt">baseline prompt</a> preserves the original wording, including “black (#fff)”. The code #fff means white. For new illustrations with a black background, use #000000. Retain the original wording when reproducing the historical test.</p>
+<pre><code class="language-text">Make a promo digital poster of [CHARACTER] (from [GAME]) character against clear black (#fff) background with lot of negative space and remove all text on background. Save original design and details of [CHARACTER] character and outfit, stylize it to hight quality illustration stylized as a references inspired by handpainted Marvel Rivals 3D artstyle. Use negative space clever way and dynamic composition and epic pose
+</code></pre>
+<p>The five-file pairing in the Chun-Li test was specific to ImageGen. If Nano Banana 3 or the nine reference files are unavailable, state what is missing before changing the workflow.</p>
+</section>
+<section id="comparison"><h2><span>07</span>Chun-Li comparison</h2><a class="example" href="brand/preview.jpg"><img src="brand/preview.jpg" alt="Higgsfield original on the left and ImageGen test on the right, with face details below"></a>
+<p><strong>Left</strong> · Nano Banana Pro, nine JPGs, 1856 × 2304. <strong>Right</strong> · ImageGen, four pairs and one JPG, 1122 × 1402. <a href="brand/prompt.txt">Exact ImageGen prompt</a> · <a href="brand/Chun-Li.png">ImageGen output</a> · <a href="brand/candidate.txt">Tested template</a>.</p>
+<p>The original has more visible brushwork, richer skin and fabric texture and softer edge lighting. The bottom of one leg falls outside the frame. The test fits the entire figure, but the surfaces look smoother, the lighting is brighter and the fingers on the lower hand are harder to distinguish. The margins were about 2% above and 4% below the figure, short of the requested 10%. The model, prompt, resolution and grouping of references all changed, so this comparison cannot isolate the effect of the prompt.</p>
+<p>For future work, aim for the original’s painterly finish and the test’s full-body framing. Check margins after generation. To compare prompts, keep the model, files, reference order and resolution fixed. Change one variable at a time. Save the exact prompt and settings with the selected image.</p>
+</section>
+<section id="art"><h2><span>08</span>Backgrounds and mascot</h2><div class="scenes"><a href="brand/9101.webp"><img loading="lazy" src="brand/9101.webp" alt="Canyon"></a><a href="brand/9102.webp"><img loading="lazy" src="brand/9102.webp" alt="Cloudbank"></a><a href="brand/9103.webp"><img loading="lazy" src="brand/9103.webp" alt="Summit"></a></div><p><strong>Backgrounds.</strong> Choose the light position to leave room for text. <a href="brand/9101.webp">Canyon</a> leaves the left side clear, <a href="brand/9102.webp">Cloudbank</a> the right and <a href="brand/9103.webp">Summit</a> the center. <a href="brand/2864.webp">Shale</a> adds high-contrast rock texture. For a versatile background, start with a square of at least 2160 × 2160 px. Use at least 1080 × 1920 for Stories and an 8:3 panorama for Lark. Check the detail at full size whenever you enlarge a source image.</p>
+<pre><code class="language-text">Paint a [ASPECT RATIO] background for a GAMED announcement. [SCENE]. Use deep graphite shadows (#090D13), cool storm blues, restrained cobalt highlights, layered atmospheric depth, broad painterly shapes and soft fog. Place the main light at [LIGHT POSITION]. Keep [TEXT AREA] quiet, dark and low contrast with room for typography. No people, characters, text, logo, particles, orbit lines, grid, watermark, UI or border.
+</code></pre>
+<div class="pets"><a href="brand/6737.webp"><img loading="lazy" src="brand/6737.webp" alt="GAMED mascot"></a><a href="brand/6721.webp"><img loading="lazy" src="brand/6721.webp" alt="GAMED mascot"></a><a href="brand/6725.webp"><img loading="lazy" src="brand/6725.webp" alt="GAMED mascot"></a></div><p><strong>Mascot.</strong> Start with <a href="brand/6737.webp">Smile</a>, <a href="brand/6721.webp">Joy</a> or <a href="brand/6725.webp">Wink</a> from the library. Preserve the head-to-body proportions, short dark hair with blue highlights, eye shape, two antennae, clothing and cool palette. For a meme, choose one familiar situation and one reaction. Prefer an existing pose. When creating a new one, attach the mascot artwork and leave out the Characters 2.0 reference set.</p>
+<pre><code class="language-text">Use the supplied GAMED mascot artwork as the identity reference. Keep the same face, head-to-body proportions, short blue-black hair, two antennae, outfit and cool blue palette. Change only the expression and gesture to [REACTION]. Keep the full antennae and both hands in frame. Match the reference linework and shading. Transparent background, no additional text, props or scenery.
+</code></pre>
+<h3>Seasonal mascot artwork</h3>
+<p>Use Nano Banana 3 on Higgsfield at 4:5 and 2K with transparent PNG output. Attach <a href="brand/6729.webp">Curious</a>, <a href="brand/6737.webp">Smile</a> and <a href="brand/6721.webp">Joy</a> in this order as separate identity references. For seasonal variants only, add one recognizable holiday gesture with a small prop. Keep the two pale antennae, cyan-tipped braids, nose bandage, ice-blue skin, navy bangs, dark choker and graphite shirt. Leave the shirt unprinted. Keep the hands, prop and antenna tips inside the frame. Check transparency against both light and dark colors. Use the seasonal table above for editable hero IDs.</p>
+</section>
+<section id="export"><h2><span>09</span>Assembly and export</h2><p>Generate the background and character as separate layers. Add the logo and lettering in Studio or a vector editor. The original black-background PNG is opaque. Mask the silhouette and export the character as a PNG or WebP with alpha transparency. Check dark hair, ribbons and rim lighting on both light and dark backgrounds.</p>
+<h3>Editable Studio project</h3>
+<p>Download the <a href="brand/project.json">complete project.json template</a>. Edit a copy and retain every template group and the media array. This starter file contains no user drafts. The <a href="brand/manifest.json">manifest</a> lists dimensions, asset IDs and paths. Each entry in <code>pos</code> uses a zero-based index.</p>
+<p>The following example creates an internal announcement with a date. Set <code>data</code> to the parsed contents of project.json, then save the resulting string as GAMED-project.json.</p>
+<pre><code class="language-js">const p = data.project
+p.t = &quot;G&quot;
+p.f = &quot;lark&quot;
+p.pos.G = 1
+Object.assign(p.pages.G[1], {
+  title: &quot;PRODUCT\nREVIEW&quot;,
+  tag: &quot;24 JAN&quot;,
+  sub: &quot;15:00 UTC  /  Lark Meeting&quot;,
+  hero: &quot;none&quot;, bg: &quot;1657&quot;, light: 39, grid: false, crop: {}
+})
+const result = JSON.stringify(data, null, 2)
+</code></pre>
+<p>For other layouts, set <code>project.t</code> to the template letter, <code>project.f</code> to the format key and <code>project.pos</code> for the chosen group. Edit <code>title</code>, <code>sub</code> and, where available, <code>tag</code>. Use up to 70 characters for the headline and 32 for the tag. The caption limits for A–G are 42, 110, 24, 64, 64, 64 and 88 characters respectively. Use string IDs or &quot;none&quot; for <code>bg</code> and <code>hero</code>. Set <code>light</code> from 0 to 100. An empty <code>crop</code> object restores the default framing.</p>
+<p>To include an external image, add an object to <code>media</code> with a unique <code>key</code> such as u123abc, a <code>kind</code> of hero or bg, a short <code>name</code> and a <code>data</code> URL containing the actual image bytes in the form <code>data:image/png;base64,…</code>. Use the same key in the card’s hero or bg field. You can also upload a file with the + button after import.</p>
+<p><strong>Open the project.</strong> Back up the current draft with <strong>Save project</strong> in the menu beside <strong>Download PNG</strong>. Select <strong>Open project</strong> in the same menu and confirm the replacement. Inspect the layout at the requested size and select <strong>Download PNG</strong>. Use the ZIP menu for multiple sizes. If your environment cannot render a PNG, return the JSON and tell the user which export remains.</p>
+<h3>Final checks</h3>
+<ul>
+<li>Verify names, dates, language and line breaks against the brief. Check readability at thumbnail size and detail at 100%.</li>
+<li>Look for unwanted elements, cropped hands and stray lettering. Confirm that the fonts have loaded and the logo retains its proportions.</li>
+<li>Verify the PNG dimensions and reopen the JSON. Deliver only the requested materials. Exclude unrelated drafts and unused personal uploads.</li>
+</ul>
+</section></article></main>
+<div role="status" id="status"></div>
+<script>
+const share=document.getElementById('share'),statusBox=document.getElementById('status')
+let timer
+async function copy(txt){
+ try{await navigator.clipboard.writeText(txt)}
+ catch{
+  const area=document.createElement('textarea')
+  area.value=txt;area.style.position='fixed';area.style.top='0';document.body.append(area);area.select()
+  const ok=document.execCommand('copy');area.remove()
+  if(!ok){prompt('Copy this text manually',txt);return}
+ }
+ statusBox.textContent='Copied';clearTimeout(timer);timer=setTimeout(()=>statusBox.textContent='',2100)
+}
+const hosted=/^https?:$/.test(location.protocol)&&!['localhost','127.0.0.1','[::1]'].includes(location.hostname)
+const url=new URL('agents.html',location.href).href
+if(hosted)document.getElementById('hint').textContent='Share the link with an agent that can access this site. Otherwise, send the ZIP file.'
+else share.textContent='Copy brief'
+share.hidden=false
+share.onclick=()=>copy(hosted?url:document.querySelector('#start code').textContent.trim())
+for(const pre of document.querySelectorAll('pre')){
+ const b=document.createElement('button');b.textContent='Copy';b.className='copy'
+ b.onclick=()=>copy(pre.querySelector('code').textContent.trim());pre.append(b)
+}
+const sections=[...document.querySelectorAll('section')],links=document.querySelectorAll('nav a')
+function current(){
+ const n=sections.reduce((j,s,i)=>s.getBoundingClientRect().top<=100?i:j,0)
+ links.forEach((a,i)=>a.classList.toggle('active',i===n))
+}
+addEventListener('scroll',current,{passive:true});current()
+</script></body></html>

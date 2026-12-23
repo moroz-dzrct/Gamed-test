@@ -1,0 +1,730 @@
+{
+  "version": 1,
+  "rules": "HOW-TO.md",
+  "holidayTemplates": {
+    "template": "H",
+    "formats": [
+      "linkedin",
+      "square",
+      "portrait",
+      "lark"
+    ],
+    "hero": "none",
+    "defaultStyle": "Abstract",
+    "occasions": [
+      {
+        "name": "Christmas",
+        "abstract": 0,
+        "scenic": 6
+      },
+      {
+        "name": "New Year",
+        "abstract": 1,
+        "scenic": 7
+      },
+      {
+        "name": "Eid Al Etihad",
+        "abstract": 2,
+        "scenic": 8
+      },
+      {
+        "name": "Ramadan",
+        "abstract": 3,
+        "scenic": 9
+      },
+      {
+        "name": "Eid Al Fitr",
+        "abstract": 4,
+        "scenic": 10
+      },
+      {
+        "name": "Eid Al Adha",
+        "abstract": 5,
+        "scenic": 11
+      }
+    ]
+  },
+  "guide": "GAMED.md",
+  "studio": "index.html",
+  "project": "brand/project.json",
+  "base": "Paths are relative to GAMED.md",
+  "dimensions": {
+    "post": [
+      1080,
+      1350
+    ],
+    "story": [
+      1080,
+      1920
+    ],
+    "wide": [
+      1920,
+      1080
+    ],
+    "linkedin": [
+      1200,
+      627
+    ],
+    "square": [
+      1200,
+      1200
+    ],
+    "portrait": [
+      1200,
+      1500
+    ],
+    "lark": [
+      4096,
+      1536
+    ]
+  },
+  "logo": "brand/logo.svg",
+  "mark": "brand/9000.svg",
+  "ribbonEnd": "brand/end.svg",
+  "display": "brand/Display.woff2",
+  "body": "brand/Inter.woff2",
+  "background": [
+    {
+      "id": "1649",
+      "name": "Vortex",
+      "file": "brand/1649.webp"
+    },
+    {
+      "id": "1652",
+      "name": "Flash",
+      "file": "brand/1652.webp"
+    },
+    {
+      "id": "1654",
+      "name": "Glow",
+      "file": "brand/1654.webp"
+    },
+    {
+      "id": "1657",
+      "name": "Storm",
+      "file": "brand/1657.webp"
+    },
+    {
+      "id": "2864",
+      "name": "Shale",
+      "file": "brand/2864.webp"
+    },
+    {
+      "id": "8371",
+      "name": "Glacier",
+      "file": "brand/8371.webp"
+    },
+    {
+      "id": "9101",
+      "name": "Canyon",
+      "file": "brand/9101.webp"
+    },
+    {
+      "id": "9102",
+      "name": "Cloudbank",
+      "file": "brand/9102.webp"
+    },
+    {
+      "id": "9103",
+      "name": "Summit",
+      "file": "brand/9103.webp"
+    },
+    {
+      "id": "9401",
+      "name": "Frostbound Lodge",
+      "file": "brand/9401.webp",
+      "occasion": "Christmas"
+    },
+    {
+      "id": "9402",
+      "name": "The Winter Tree",
+      "file": "brand/9402.webp",
+      "occasion": "Christmas"
+    },
+    {
+      "id": "9403",
+      "name": "Midnight in Dubai",
+      "file": "brand/9403.webp",
+      "occasion": "New Year"
+    },
+    {
+      "id": "9404",
+      "name": "The Countdown",
+      "file": "brand/9404.webp",
+      "occasion": "New Year"
+    },
+    {
+      "id": "9405",
+      "name": "Union Peak",
+      "file": "brand/9405.webp",
+      "occasion": "Eid Al Etihad"
+    },
+    {
+      "id": "9406",
+      "name": "Lantern at Dusk",
+      "file": "brand/9406.webp",
+      "occasion": "Ramadan"
+    },
+    {
+      "id": "9407",
+      "name": "Evening Courtyard",
+      "file": "brand/9407.webp",
+      "occasion": "Eid Al Fitr"
+    },
+    {
+      "id": "9408",
+      "name": "Oasis at Dawn",
+      "file": "brand/9408.webp",
+      "occasion": "Eid Al Adha"
+    },
+    {
+      "id": "10397",
+      "name": "Rift",
+      "file": "brand/10397.webp"
+    },
+    {
+      "id": "none",
+      "name": "Charcoal",
+      "file": null
+    }
+  ],
+  "hero": [
+    {
+      "id": "1645",
+      "name": "Wraith · Apex Legends",
+      "file": "brand/1645.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Wraith",
+      "game": "Apex Legends"
+    },
+    {
+      "id": "2254",
+      "name": "Shadowheart · Baldur’s Gate 3",
+      "file": "brand/2254.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Shadowheart",
+      "game": "Baldur’s Gate 3"
+    },
+    {
+      "id": "3609",
+      "name": "Crystal Maiden · Dota 2",
+      "file": "brand/3609.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Crystal Maiden",
+      "game": "Dota 2"
+    },
+    {
+      "id": "5716",
+      "name": "Mascot · Lean",
+      "file": "brand/5716.webp",
+      "category": "mascot",
+      "pose": "Lean",
+      "usage": "Last resort for informal greetings only. Never in H or G."
+    },
+    {
+      "id": "6709",
+      "name": "Mascot · Champion",
+      "file": "brand/6709.webp",
+      "category": "mascot",
+      "pose": "Champion",
+      "usage": "Last resort for informal greetings only. Never in H or G."
+    },
+    {
+      "id": "6713",
+      "name": "Mascot · Look",
+      "file": "brand/6713.webp",
+      "category": "mascot",
+      "pose": "Look",
+      "usage": "Last resort for informal greetings only. Never in H or G."
+    },
+    {
+      "id": "6717",
+      "name": "Mascot · Surprise",
+      "file": "brand/6717.webp",
+      "category": "mascot",
+      "pose": "Surprise",
+      "usage": "Last resort for informal greetings only. Never in H or G."
+    },
+    {
+      "id": "6721",
+      "name": "Mascot · Joy",
+      "file": "brand/6721.webp",
+      "category": "mascot",
+      "pose": "Joy",
+      "usage": "Last resort for informal greetings only. Never in H or G."
+    },
+    {
+      "id": "6725",
+      "name": "Mascot · Wink",
+      "file": "brand/6725.webp",
+      "category": "mascot",
+      "pose": "Wink",
+      "usage": "Last resort for informal greetings only. Never in H or G."
+    },
+    {
+      "id": "6729",
+      "name": "Mascot · Curious",
+      "file": "brand/6729.webp",
+      "category": "mascot",
+      "pose": "Curious",
+      "usage": "Last resort for informal greetings only. Never in H or G."
+    },
+    {
+      "id": "6737",
+      "name": "Mascot · Smile",
+      "file": "brand/6737.webp",
+      "category": "mascot",
+      "pose": "Smile",
+      "usage": "Last resort for informal greetings only. Never in H or G."
+    },
+    {
+      "id": "6741",
+      "name": "Mascot · Tilt",
+      "file": "brand/6741.webp",
+      "category": "mascot",
+      "pose": "Tilt",
+      "usage": "Last resort for informal greetings only. Never in H or G."
+    },
+    {
+      "id": "7765",
+      "name": "The Merchant · Resident Evil 4",
+      "file": "brand/7765.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "The Merchant",
+      "game": "Resident Evil 4"
+    },
+    {
+      "id": "7853",
+      "name": "Engineer · Team Fortress 2",
+      "file": "brand/7853.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Engineer",
+      "game": "Team Fortress 2"
+    },
+    {
+      "id": "7925",
+      "name": "Illidan Stormrage · World of Warcraft",
+      "file": "brand/7925.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Illidan Stormrage",
+      "game": "World of Warcraft"
+    },
+    {
+      "id": "8423",
+      "name": "The Lich King · World of Warcraft",
+      "file": "brand/8423.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "The Lich King",
+      "game": "World of Warcraft"
+    },
+    {
+      "id": "9000",
+      "name": "GAMED mark",
+      "file": "brand/9000.svg"
+    },
+    {
+      "id": "9201",
+      "name": "Chun-Li · Street Fighter",
+      "file": "brand/9201.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Chun-Li",
+      "game": "Street Fighter"
+    },
+    {
+      "id": "9202",
+      "name": "Kratos · God of War Ragnarök",
+      "file": "brand/9202.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Kratos",
+      "game": "God of War Ragnarök"
+    },
+    {
+      "id": "9203",
+      "name": "Lara Croft · Tomb Raider",
+      "file": "brand/9203.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Lara Croft",
+      "game": "Tomb Raider"
+    },
+    {
+      "id": "9204",
+      "name": "Geralt of Rivia · The Witcher 3: Wild Hunt",
+      "file": "brand/9204.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Geralt of Rivia",
+      "game": "The Witcher 3: Wild Hunt"
+    },
+    {
+      "id": "9205",
+      "name": "Master Chief · Halo Infinite",
+      "file": "brand/9205.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Master Chief",
+      "game": "Halo Infinite"
+    },
+    {
+      "id": "9208",
+      "name": "Arjun Devraj · Saros",
+      "file": "brand/9208.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Arjun Devraj",
+      "game": "Saros"
+    },
+    {
+      "id": "9209",
+      "name": "Kliff · Crimson Desert",
+      "file": "brand/9209.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Kliff",
+      "game": "Crimson Desert"
+    },
+    {
+      "id": "9210",
+      "name": "Grace Ashcroft · Resident Evil Requiem",
+      "file": "brand/9210.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Grace Ashcroft",
+      "game": "Resident Evil Requiem"
+    },
+    {
+      "id": "9211",
+      "name": "Leon S. Kennedy · Resident Evil Requiem",
+      "file": "brand/9211.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Leon S. Kennedy",
+      "game": "Resident Evil Requiem"
+    },
+    {
+      "id": "9301",
+      "name": "Geralt of Rivia · The Witcher 3: Wild Hunt · Christmas",
+      "file": "brand/9301.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Geralt of Rivia",
+      "game": "The Witcher 3: Wild Hunt",
+      "occasion": "Christmas"
+    },
+    {
+      "id": "9302",
+      "name": "Crystal Maiden · Dota 2 · Christmas",
+      "file": "brand/9302.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Crystal Maiden",
+      "game": "Dota 2",
+      "occasion": "Christmas"
+    },
+    {
+      "id": "9303",
+      "name": "Lara Croft · Tomb Raider · New Year",
+      "file": "brand/9303.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Lara Croft",
+      "game": "Tomb Raider",
+      "occasion": "New Year"
+    },
+    {
+      "id": "9304",
+      "name": "Engineer · Team Fortress 2 · New Year",
+      "file": "brand/9304.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Engineer",
+      "game": "Team Fortress 2",
+      "occasion": "New Year"
+    },
+    {
+      "id": "9305",
+      "name": "Kratos · God of War Ragnarök · Eid Al Etihad",
+      "file": "brand/9305.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Kratos",
+      "game": "God of War Ragnarök",
+      "occasion": "Eid Al Etihad"
+    },
+    {
+      "id": "9306",
+      "name": "Shadowheart · Baldur’s Gate 3 · Ramadan",
+      "file": "brand/9306.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Shadowheart",
+      "game": "Baldur’s Gate 3",
+      "occasion": "Ramadan"
+    },
+    {
+      "id": "9307",
+      "name": "Chun-Li · Street Fighter · Eid Al Fitr",
+      "file": "brand/9307.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Chun-Li",
+      "game": "Street Fighter",
+      "occasion": "Eid Al Fitr"
+    },
+    {
+      "id": "9308",
+      "name": "Leon S. Kennedy · Resident Evil Requiem · Eid Al Adha",
+      "file": "brand/9308.webp",
+      "category": "illustrations",
+      "usage": "No greetings or holiday posts. Never use Kratos in religious content.",
+      "character": "Leon S. Kennedy",
+      "game": "Resident Evil Requiem",
+      "occasion": "Eid Al Adha"
+    },
+    {
+      "id": "9501",
+      "name": "Mascot · Gift Surprise · Christmas",
+      "file": "brand/9501.webp",
+      "category": "mascot",
+      "pose": "Gift Surprise",
+      "usage": "Last resort for informal greetings only. Never in H or G.",
+      "occasion": "Christmas"
+    },
+    {
+      "id": "9502",
+      "name": "Mascot · Tree Trimming · Christmas",
+      "file": "brand/9502.webp",
+      "category": "mascot",
+      "pose": "Tree Trimming",
+      "usage": "Last resort for informal greetings only. Never in H or G.",
+      "occasion": "Christmas"
+    },
+    {
+      "id": "9503",
+      "name": "Mascot · Midnight Spark · New Year",
+      "file": "brand/9503.webp",
+      "category": "mascot",
+      "pose": "Midnight Spark",
+      "usage": "Last resort for informal greetings only. Never in H or G.",
+      "occasion": "New Year"
+    },
+    {
+      "id": "9504",
+      "name": "Mascot · Countdown · New Year",
+      "file": "brand/9504.webp",
+      "category": "mascot",
+      "pose": "Countdown",
+      "usage": "Last resort for informal greetings only. Never in H or G.",
+      "occasion": "New Year"
+    },
+    {
+      "id": "9505",
+      "name": "Mascot · Flag Wave · Eid Al Etihad",
+      "file": "brand/9505.webp",
+      "category": "mascot",
+      "pose": "Flag Wave",
+      "usage": "Last resort for informal greetings only. Never in H or G.",
+      "occasion": "Eid Al Etihad"
+    },
+    {
+      "id": "9506",
+      "name": "Mascot · Lantern Glow · Ramadan",
+      "file": "brand/9506.webp",
+      "category": "mascot",
+      "pose": "Lantern Glow",
+      "usage": "Last resort for informal greetings only. Never in H or G.",
+      "occasion": "Ramadan"
+    },
+    {
+      "id": "9507",
+      "name": "Mascot · Eid Treats · Eid Al Fitr",
+      "file": "brand/9507.webp",
+      "category": "mascot",
+      "pose": "Eid Treats",
+      "usage": "Last resort for informal greetings only. Never in H or G.",
+      "occasion": "Eid Al Fitr"
+    },
+    {
+      "id": "9508",
+      "name": "Mascot · Coffee Welcome · Eid Al Adha",
+      "file": "brand/9508.webp",
+      "category": "mascot",
+      "pose": "Coffee Welcome",
+      "usage": "Last resort for informal greetings only. Never in H or G.",
+      "occasion": "Eid Al Adha"
+    },
+    {
+      "id": "none",
+      "name": "No character",
+      "file": null
+    }
+  ],
+  "lighting": [
+    {
+      "id": "2874",
+      "name": "Haze",
+      "file": "brand/2874.webp"
+    },
+    {
+      "id": "7761",
+      "name": "Blue",
+      "file": "brand/7761.webp"
+    },
+    {
+      "id": "8076",
+      "name": "Ice",
+      "file": "brand/8076.webp"
+    },
+    {
+      "id": "8417",
+      "name": "Amber",
+      "file": "brand/8417.webp"
+    },
+    {
+      "id": "14788",
+      "name": "Gold",
+      "file": "brand/14788.webp"
+    }
+  ],
+  "mascotGeneration": {
+    "provider": "Higgsfield",
+    "model": "nano_banana_3",
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "background": "transparent",
+    "output_format": "png",
+    "references": [
+      "brand/6729.webp",
+      "brand/6737.webp",
+      "brand/6721.webp"
+    ]
+  },
+  "characterGeneration": {
+    "provider": "Higgsfield",
+    "model": "nano_banana_3",
+    "aspect_ratio": "4:5",
+    "resolution": "2k",
+    "background": "transparent",
+    "output_format": "png",
+    "use_case": "characters",
+    "count": 1,
+    "prompt": "brand/nano-banana-3.txt"
+  },
+  "references": [
+    "brand/01.jpg",
+    "brand/02.jpg",
+    "brand/03.jpg",
+    "brand/04.jpg",
+    "brand/05.jpg",
+    "brand/06.jpg",
+    "brand/07.jpg",
+    "brand/08.jpg",
+    "brand/09.jpg"
+  ],
+  "baseline": "brand/baseline.txt",
+  "candidate": "brand/candidate.txt",
+  "testPrompt": "brand/prompt.txt",
+  "original": "brand/original.png",
+  "test": "brand/Chun-Li.png",
+  "files": [
+    "brand/01.jpg",
+    "brand/02.jpg",
+    "brand/03.jpg",
+    "brand/04.jpg",
+    "brand/05.jpg",
+    "brand/06.jpg",
+    "brand/07.jpg",
+    "brand/08.jpg",
+    "brand/09.jpg",
+    "brand/Chun-Li.png",
+    "brand/baseline.txt",
+    "brand/candidate.txt",
+    "brand/lark.jpg",
+    "brand/nano-banana-3.txt",
+    "brand/original.png",
+    "brand/preview.jpg",
+    "brand/prompt.txt",
+    "brand/social.jpg",
+    "brand/10397.webp",
+    "brand/14788.webp",
+    "brand/1645.webp",
+    "brand/1649.webp",
+    "brand/1652.webp",
+    "brand/1654.webp",
+    "brand/1657.webp",
+    "brand/2254.webp",
+    "brand/2864.webp",
+    "brand/2874.webp",
+    "brand/3609.webp",
+    "brand/5716.webp",
+    "brand/6709.webp",
+    "brand/6713.webp",
+    "brand/6717.webp",
+    "brand/6721.webp",
+    "brand/6725.webp",
+    "brand/6729.webp",
+    "brand/6737.webp",
+    "brand/6741.webp",
+    "brand/7761.webp",
+    "brand/7765.webp",
+    "brand/7853.webp",
+    "brand/7925.webp",
+    "brand/8076.webp",
+    "brand/8371.webp",
+    "brand/8417.webp",
+    "brand/8423.webp",
+    "brand/9000.svg",
+    "brand/9101.webp",
+    "brand/9102.webp",
+    "brand/9103.webp",
+    "brand/9201.webp",
+    "brand/9202.webp",
+    "brand/9203.webp",
+    "brand/9204.webp",
+    "brand/9205.webp",
+    "brand/9208.webp",
+    "brand/9209.webp",
+    "brand/9210.webp",
+    "brand/9211.webp",
+    "brand/9301.webp",
+    "brand/9302.webp",
+    "brand/9303.webp",
+    "brand/9304.webp",
+    "brand/9305.webp",
+    "brand/9306.webp",
+    "brand/9307.webp",
+    "brand/9308.webp",
+    "brand/9401.webp",
+    "brand/9402.webp",
+    "brand/9403.webp",
+    "brand/9404.webp",
+    "brand/9405.webp",
+    "brand/9406.webp",
+    "brand/9407.webp",
+    "brand/9408.webp",
+    "brand/9501.webp",
+    "brand/9502.webp",
+    "brand/9503.webp",
+    "brand/9504.webp",
+    "brand/9505.webp",
+    "brand/9506.webp",
+    "brand/9507.webp",
+    "brand/9508.webp",
+    "brand/Display.txt",
+    "brand/Display.woff2",
+    "brand/Inter.txt",
+    "brand/Inter.woff2",
+    "brand/end.svg",
+    "brand/logo.svg",
+    "brand/paint.js"
+  ]
+}

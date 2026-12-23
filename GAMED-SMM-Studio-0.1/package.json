@@ -1,1 +1,12 @@
-{"name":"gamed-smm-studio","private":true,"scripts":{"build":"node src/build.cjs"},"devDependencies":{"sharp":"0.35.6"}}
+{
+  "name": "gamed-smm-studio",
+  "private": true,
+  "scripts": {
+    "build": "node src/build.cjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.6",
+    "marked": "17.0.5",
+    "jszip": "3.10.1"
+  }
+}

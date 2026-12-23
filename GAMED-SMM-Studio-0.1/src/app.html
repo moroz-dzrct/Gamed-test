@@ -8,22 +8,23 @@
 <header>
  <div class="brand"><img id="wordmark" alt="Gamed"><span>SMM Studio</span></div>
  <div class="history"><button id="undo" aria-label="Undo" title="Undo · ⌘Z" data-i="undo"></button><button id="redo" aria-label="Redo" title="Redo · ⇧⌘Z" data-i="redo"></button></div>
- <div id="save"><i data-i="cloud"></i><span>Local project</span></div>
- <button id="help" title="Help" aria-label="Help" data-i="help"></button>
+ <a id="rules" href="how-to.html" target="_blank" rel="noopener" aria-label="How to &amp; restrictions"><i data-i="notice"></i>How to<span> &amp; restrictions</span></a>
+ <a id="ai-guide" href="@GUIDE@" target="_blank" rel="noopener" aria-label="AI Guide" title="AI Guide · Brand assets and prompts">AI<span> Guide</span></a>
  <div class="download"><button id="png"><i data-i="download"></i><b>Download PNG</b></button><button aria-label="Export options" id="more" data-i="down"></button>
- <div id="menu" hidden><button id="batch">All formats · ZIP</button><button id="series">Entire series · ZIP</button><button id="bundle">All cards and formats · ZIP</button></div></div>
+ <div id="menu" hidden><button id="linkedinPack">LinkedIn · 3 sizes · ZIP</button><button id="batch">All formats · ZIP</button><button id="series">Entire series · ZIP</button><button id="bundle">All cards and formats · ZIP</button><hr><button id="backup">Save project</button><button id="restore">Open project</button></div></div>
 </header>
 <main>
  <aside class="library">
-  <h2>Templates</h2><nav id="templates"></nav>
+  <h2>Templates</h2><button id="back">‹ All templates</button><nav id="templates"></nav>
   <div class="sep"></div>
   <div class="between"><h3 id="variantLabel">Variants</h3><div id="manage"><button id="prevStep" aria-label="Move left" title="Move left" data-i="right"></button><button id="nextStep" aria-label="Move right" title="Move right" data-i="right"></button><button id="remove" title="Remove step" data-i="trash"></button><button id="add" title="Add step" data-i="plus"></button></div></div>
+  <div id="holidayStyles" class="steps" role="group" aria-label="Holiday style" hidden><button>Abstract</button><button>Scenic</button></div>
   <div id="variants"></div>
   <div class="spacer"></div>
   <button id="reset"><i data-i="reset"></i>Reset layout</button>
  </aside>
  <section class="work">
-  <div class="formats"><div id="formats"></div></div>
+  <div class="formats"><span id="internal">Lark banners · 8:3</span><div id="formats"></div></div>
   <div id="stage">
    <div id="paper"><canvas width="1080" height="1350" id="art" aria-label="Preview"></canvas><div id="guide" hidden></div></div>
   </div>
@@ -40,21 +41,28 @@
    <label for="title" class="between">Headline <small id="count"></small></label>
    <textarea id="title" rows="2" maxlength="70" spellcheck="false" placeholder="Enter headline"></textarea>
    <div class="steps" id="sizes"><button data-size="70">Medium</button><button data-size="100">Large</button><button data-size="125">Huge</button></div>
-   <label for="sub" id="subLabel"></label><textarea rows="1" maxlength="42" id="sub" spellcheck="false"></textarea>
+   <div id="tagRow" hidden><label id="tagLabel" for="tag"></label><textarea rows="1" maxlength="32" id="tag"></textarea></div><label for="sub" id="subLabel"></label><textarea rows="1" maxlength="42" id="sub" spellcheck="false"></textarea>
+   <p id="copyNote" role="status" hidden></p>
   </section>
   <section class="asset" id="heroSection">
-   <div class="between"><h2>Character</h2><button class="all" id="allhero">All<i data-i="right"></i></button></div>
+   <div class="between"><h2>Character or mark</h2><button class="all" id="allhero" aria-label="All artwork" aria-haspopup="dialog">All<i data-i="right"></i></button></div>
+   <div class="steps artCategories" role="group" aria-label="Artwork category">
+    <button data-category="illustrations">Illustrations</button>
+    <button data-category="mascot">Mascot</button>
+   </div>
    <div class="picks" id="hero"></div>
+   <div id="heroName" aria-live="polite"></div>
+   <p id="artNote" hidden>For gameplay posts only. For greetings, use H · Holidays.</p>
    <div class="slider"><label for="zoom">Scale</label><input id="zoom" type="range" min="40" max="240"><output for="zoom"></output></div>
    <div class="between"><button class="move" id="movehero"><i data-i="move"></i>Move character</button><button title="Reset position" aria-label="Reset character crop" data-i="reset" id="resethero"></button></div>
   </section>
   <section class="asset">
-   <div class="between"><h2>Background</h2><button class="all" id="allbg">All<i data-i="right"></i></button></div>
+   <div class="between"><h2>Background</h2><button class="all" id="allbg" aria-label="All backgrounds" aria-haspopup="dialog">All<i data-i="right"></i></button></div>
    <div class="picks" id="bg"></div>
    <div class="slider"><label for="light">Brightness</label><input id="light" type="range" min="0" max="100"><output for="light"></output></div>
    <div class="slider" id="bgZoomRow" hidden><label for="bzoom">Scale</label><input id="bzoom" type="range" min="100" max="240"><output for="bzoom"></output></div>
    <div class="between"><button class="move" id="movebg"><i data-i="move"></i>Move background</button><button title="Reset position" aria-label="Reset background crop" data-i="reset" id="resetbg"></button></div>
-   <label class="between toggle">Brand grid<input type="checkbox" id="grid"></label>
+   <label class="between" id="effects">Lighting<select id="fx"><option value="">None</option><option value="2874">Haze</option><option value="7761">Blue</option><option value="8076">Ice</option><option value="8417">Amber</option><option value="14788">Gold</option></select></label><label class="between toggle">Brand grid<input type="checkbox" id="grid"></label>
   </section>
  </aside>
 </main>

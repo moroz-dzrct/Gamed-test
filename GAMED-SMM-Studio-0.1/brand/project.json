@@ -1,0 +1,338 @@
+{
+  "project": {
+    "t": "G",
+    "f": "lark",
+    "pos": {
+      "H": 0,
+      "G": 0,
+      "A": 0,
+      "B": 0,
+      "D": 0,
+      "E": 0,
+      "F": 0,
+      "C": 0
+    },
+    "pages": {
+      "H": [
+        {
+          "title": "MERRY\nCHRISTMAS",
+          "sub": "Warm wishes from all of us at GAMED",
+          "hero": "none",
+          "bg": "9101",
+          "light": 74,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "HAPPY\nNEW YEAR",
+          "sub": "Here’s to a bright year ahead",
+          "hero": "none",
+          "bg": "1652",
+          "light": 74,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "EID AL\nETIHAD",
+          "sub": "Celebrating the unity of the UAE",
+          "hero": "none",
+          "bg": "9103",
+          "light": 74,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "RAMADAN\nKAREEM",
+          "sub": "Wishing you a peaceful month",
+          "hero": "none",
+          "bg": "9102",
+          "light": 74,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "EID AL FITR\nMUBARAK",
+          "sub": "Wishing you and your loved ones a joyful Eid",
+          "hero": "none",
+          "bg": "1654",
+          "light": 74,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "EID AL ADHA\nMUBARAK",
+          "sub": "May this Eid bring you peace and joy",
+          "hero": "none",
+          "bg": "1657",
+          "light": 74,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "MERRY\nCHRISTMAS",
+          "sub": "Warm wishes from all of us at GAMED",
+          "hero": "none",
+          "bg": "9402",
+          "light": 97,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "HAPPY\nNEW YEAR",
+          "sub": "Here’s to a bright year ahead",
+          "hero": "none",
+          "bg": "9403",
+          "light": 97,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "EID AL\nETIHAD",
+          "sub": "Celebrating the unity of the UAE",
+          "hero": "none",
+          "bg": "9405",
+          "light": 97,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "RAMADAN\nKAREEM",
+          "sub": "Wishing you a peaceful month",
+          "hero": "none",
+          "bg": "9406",
+          "light": 97,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "EID AL FITR\nMUBARAK",
+          "sub": "Wishing you and your loved ones a joyful Eid",
+          "hero": "none",
+          "bg": "9407",
+          "light": 97,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "EID AL ADHA\nMUBARAK",
+          "sub": "May this Eid bring you peace and joy",
+          "hero": "none",
+          "bg": "9408",
+          "light": 97,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        }
+      ],
+      "G": [
+        {
+          "title": "ALL HANDS",
+          "sub": "Thursday, 18 January   /   16:00 UTC",
+          "hero": "none",
+          "bg": "9103",
+          "light": 85,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "PRODUCT\nDEMO",
+          "sub": "15:00 UTC   /   Lark Meeting",
+          "hero": "none",
+          "bg": "1657",
+          "light": 39,
+          "grid": false,
+          "crop": {},
+          "tag": "24 JAN"
+        },
+        {
+          "title": "STUDIO\nNEWS",
+          "sub": "January edition",
+          "hero": "none",
+          "bg": "9102",
+          "light": 94,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "WELCOME\nABOARD",
+          "sub": "Meet the newest members of our team",
+          "hero": "none",
+          "bg": "none",
+          "light": 100,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "RELEASE NOTES",
+          "sub": "Platform update   /   Version 2.4",
+          "hero": "none",
+          "bg": "9101",
+          "light": 96,
+          "grid": false,
+          "crop": {},
+          "tag": ""
+        },
+        {
+          "title": "PLAYTEST",
+          "sub": "Sign up in Lark",
+          "hero": "none",
+          "bg": "2864",
+          "light": 63,
+          "grid": false,
+          "crop": {},
+          "tag": "FRIDAY   17:00 UTC"
+        }
+      ],
+      "A": [
+        {
+          "title": "ASK ME\nANYTHING",
+          "sub": "LIVE ON DISCORD",
+          "hero": "1645",
+          "bg": "1657",
+          "light": 77,
+          "grid": true,
+          "crop": {}
+        },
+        {
+          "title": "MATCH\nREVIEW",
+          "sub": "WATCH THE REPLAY",
+          "hero": "3609",
+          "bg": "10397",
+          "light": 52,
+          "grid": true,
+          "crop": {}
+        }
+      ],
+      "B": [
+        {
+          "title": "CONNECT YOUR\nPLATFORMS",
+          "sub": "Link your gaming accounts to GAMED.",
+          "hero": "7853",
+          "bg": "1657",
+          "light": 36,
+          "grid": true,
+          "crop": {}
+        },
+        {
+          "title": "TRACK YOUR\nPROGRESS",
+          "sub": "See how your stats change after each match.",
+          "hero": "7925",
+          "bg": "1657",
+          "light": 36,
+          "grid": true,
+          "crop": {}
+        },
+        {
+          "title": "REDEEM YOUR\nREWARDS",
+          "sub": "Choose a reward from the catalog.",
+          "hero": "7765",
+          "bg": "1657",
+          "light": 36,
+          "grid": true,
+          "crop": {}
+        }
+      ],
+      "D": [
+        {
+          "title": "GAMED\nUPDATE",
+          "sub": "Smarter  /  Faster  /  More human",
+          "hero": "9000",
+          "bg": "1657",
+          "light": 62,
+          "grid": true,
+          "crop": {},
+          "tag": "Winter edition"
+        },
+        {
+          "title": "PATCH\nNOTES",
+          "sub": "New features  /  Fixes  /  Balance",
+          "hero": "6709",
+          "bg": "1649",
+          "light": 58,
+          "grid": true,
+          "crop": {},
+          "tag": "Release 02"
+        }
+      ],
+      "E": [
+        {
+          "title": "TEAM\nALL-HANDS",
+          "sub": "16:00 UTC  /  Lark Meeting",
+          "hero": "6721",
+          "bg": "1652",
+          "light": 52,
+          "grid": true,
+          "crop": {},
+          "tag": "18 JAN"
+        },
+        {
+          "title": "DESIGN\nREVIEW",
+          "sub": "14:30 UTC  /  Studio A",
+          "hero": "7925",
+          "bg": "10397",
+          "light": 65,
+          "grid": true,
+          "crop": {},
+          "tag": "24 JAN"
+        }
+      ],
+      "F": [
+        {
+          "title": "PRODUCT\nDESIGNER",
+          "sub": "Full-time  /  Remote",
+          "hero": "7853",
+          "bg": "8371",
+          "light": 56,
+          "grid": true,
+          "crop": {},
+          "tag": "We’re hiring"
+        },
+        {
+          "title": "GAMEPLAY\nENGINEER",
+          "sub": "Engineering  /  Hybrid",
+          "hero": "2254",
+          "bg": "1654",
+          "light": 74,
+          "grid": true,
+          "crop": {},
+          "tag": "Open role"
+        }
+      ],
+      "C": [
+        {
+          "title": "WHO’S YOUR\nMAIN?",
+          "sub": "COMMUNITY",
+          "hero": "6737",
+          "bg": "1649",
+          "light": 32,
+          "grid": true,
+          "crop": {}
+        },
+        {
+          "title": "ONE MORE\nGAME?",
+          "sub": "COMMUNITY",
+          "hero": "6721",
+          "bg": "1649",
+          "light": 32,
+          "grid": true,
+          "crop": {}
+        }
+      ]
+    }
+  },
+  "media": []
+}
